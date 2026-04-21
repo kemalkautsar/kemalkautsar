@@ -1,4 +1,8 @@
-## Hi there 👋
+I have dedicated myself to focusing on mechanical engineering projects with occasional but privately commissioned coding projects.
+
+I have founded BVTools. (@bvtools.id on Instagram), created multiple products for general transportation uses (motorcycle, bicycle, automobile) as well as multiple niche and one-off products.
+
+I’ve sold over 200 products across Indonesia, Malaysia, Singapore, Italy, Germany, the Netherlands, and Canada, and my products have also reached the French market via a dedicated seller.
 
 <!--
 **kemalkautsar/kemalkautsar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
